@@ -1,0 +1,11 @@
+# local helper files for the report (not part of the submission)
+sql/report_outputs.sql
+report_outputs.txt
+
+# web app: dependencies, build output, secrets
+web/node_modules/
+web/.next/
+web/.vercel/
+web/.env
+web/.env.local
+web/.env*.local

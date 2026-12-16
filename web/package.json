@@ -1,0 +1,20 @@
+{
+  "name": "afro-concerts-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web front-end for the African Music Concert Management System database",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "mysql2": "^3.11.0",
+    "next": "^15.5.7",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1"
+  },
+  "engines": {
+    "node": ">=18.18"
+  }
+}
