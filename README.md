@@ -8,7 +8,7 @@ Sciences), domain: *Event Management System*.
 | | |
 |---|---|
 | **Student** | Chelsea Achieng Ohito (ID: GH1059707) |
-| **Video demo** | _link to your 3–5 minute video_ |
+| **Video demo** | [Watch the video on OneDrive](https://1drv.ms/v/c/33cb780d55a871e3/IQBnPsXgQMz9Ta7iOgoTTitVAa0xNU3pvY_gQ-5Aog9P_oc?e=vGIJgz) |
 | **DBMS** | MySQL 8.0.16 or newer |
 
 ---
